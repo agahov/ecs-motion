@@ -1,0 +1,7 @@
+{
+  "size": { "width": 1280, "height": 720 },
+  "background": "#101018",
+  "physics": { "gravity": { "x": 0, "y": 0 } },
+  "grid": { "cell": 32 },
+  "debug": { "showColliders": true, "showStats": true }
+}
